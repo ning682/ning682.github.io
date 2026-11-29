@@ -1,0 +1,35 @@
+{
+  "class": "DepictionTabView",
+  "tintColor": "#08a8b4",
+  "tabs": [
+    {
+      "tabname": "详情",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "ThemeBoard 引擎"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "ThemeBoard 的图标替换引擎（注入 SpringBoard）。只需要装一次，之后换主题不用重装。"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.51"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "RootHide · arm64e"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "Ning"
+        }
+      ]
+    }
+  ]
+}

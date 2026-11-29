@@ -1,0 +1,24 @@
+Origin: Ning源
+Label: Ning源
+Suite: stable
+Version: 1.0
+Architectures: iphoneos-arm64e
+Components: main
+Description: Ning源 · RootHide
+Date: Sun, 29 Nov 2026 10:08:49 GMT
+
+MD5Sum:
+ b6ae6460a9ddbd02e2bd09dfd395b9b4 10365 Packages
+ 0549a1aeed1caa8182b9fbc72ba564bf 4216 Packages.gz
+ df4c83c54435153c9eee0ba663436071 4081 Packages.bz2
+ af8c6fbf01a69cf5a7b2a88705f3d1c8 3912 Packages.xz
+SHA1:
+ 56ec700c25c57ca2eabef36f21e71fbc4a6b215e 10365 Packages
+ fd9e24462c8fa693161838cca59d769efa221553 4216 Packages.gz
+ beb0bba6585a49eda94005e7a01b3de96b33533e 4081 Packages.bz2
+ ee772ce7190b825344650299c07d3abaab8d6255 3912 Packages.xz
+SHA256:
+ 89f0927f6b3107f08831cfee88aacf2cb45cc58b4131a99ae4b457cbb0b88627 10365 Packages
+ f8dc527b7036f985c7ddc3f4b5037924d264c1a67e41ed1fc992a6ba13fba9c7 4216 Packages.gz
+ a8571816b491501da6aca815979cf35f54138e72f567a13fa8c6f1252779512d 4081 Packages.bz2
+ d79e1387d3dd68ffbcb043d9e2198e8b8c1120ae4cd64c3fdfaf36142cd706af 3912 Packages.xz

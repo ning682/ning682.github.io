@@ -1,0 +1,35 @@
+{
+  "class": "DepictionTabView",
+  "tintColor": "#08a8b4",
+  "tabs": [
+    {
+      "tabname": "详情",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "qqEncryption"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "QQ static-photo Base64 containers with a circular toggle and file decode preview. Base64 provides no secrecy."
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.0.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "RootHide · arm64e"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "Ning"
+        }
+      ]
+    }
+  ]
+}

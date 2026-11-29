@@ -1,0 +1,21 @@
+{
+  "expected": 18,
+  "available": 15,
+  "pending": [
+    {
+      "package": "com.evgeniy558.controlcenter18",
+      "name": "ControlCenter18",
+      "version": "3.0-beta6"
+    },
+    {
+      "package": "ch.xxtou.hudapp.jb",
+      "name": "TrollSpeed JB",
+      "version": "2.0-15"
+    },
+    {
+      "package": "com.charlieleung.trollopenjb",
+      "name": "TrollOpen",
+      "version": "1.3.7"
+    }
+  ]
+}

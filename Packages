@@ -1,0 +1,270 @@
+Package: com.hmmzzz.fontmanager
+Version: 0.3.9
+Architecture: iphoneos-arm64e
+Maintainer: Ning&Hmmzzz
+Installed-Size: 1556
+Depends: firmware (>= 16.0), uikittools
+Conflicts: com.nan.bindfs, cn.zqbb.hello.mnt
+Filename: debs/roothide/com.hmmzzz.fontmanager_0.3.9_iphoneos-arm64e.deb
+Size: 407314
+MD5sum: 5897defaf1932012688d1e412700420b
+SHA1: 8d6c842b1f4d003e0d8b1c007b1d385cf9f046c9
+SHA256: d975e114a856e19745f4a48c93f84f1882972d43588e49bf2e9ad5ad56339322
+Section: 应用
+Homepage: https://hmmzzz.github.io/repo/
+Description: iOS 16+ 全局字体管理器，支持 conventional rootless 与 RootHide。
+ 可在 App 内导入 ZIP、TTF、TTC 和 OTF 字体，创建并切换多套字体方案，
+ 将字体安全应用到整个系统，也可以随时恢复系统默认字体。
+ .
+ MarkFont 使用只读字体镜像，不直接修改系统字体文件，并支持重新越狱后
+ 自动恢复已启用的字体。两种环境需要安装各自对应的软件包，请勿混装。
+Author: Ning&Hmmzzz
+Icon: https://ning682.github.io/debs/icons/markfont.png
+SileoDepiction: https://ning682.github.io/depictions/markfont.json
+Name: MarkFont
+
+Package: com.layii.ccrnd
+Version: 0.1.0-2
+Architecture: iphoneos-arm64e
+Maintainer: LaYii
+Installed-Size: 172
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 14.0)
+Filename: debs/roothide/com.layii.ccrnd_0.1.0-2_iphoneos-arm64e.deb
+Size: 4900
+MD5sum: 9210cd9de85470b4092c86eb55fc5439
+SHA1: b7e0b6106f181268fcdee8bf77722355f140baa1
+SHA256: f4ac77318858c11998f3f0ef65b28bd280079f32c5ecbecf8a0be9c01df06d3e
+Section: 系统增强
+Description: 去除录屏延迟
+Author: LaYii
+Icon: https://ning682.github.io/debs/icons/luzhi.jpg
+Name: 去除录屏延迟
+
+Package: com.sorenning.trollstore
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Maintainer: Minis
+Depends: mobilesubstrate
+Filename: debs/roothide/com.sorenning.trollstore_1.1.0_iphoneos-arm64e.deb
+Size: 27740
+MD5sum: baba080236d14130782052ea8ae9a6ce
+SHA1: fc212ecaba7173e1203d9264cf08a6169935fc43
+SHA256: 82a8dfe854b733fd0b82fc11281db1ff6352d57bcd0fba09a6bec10e2e2b621b
+Section: 应用
+Description: Simplified Chinese UI localization layer for TrollStore 2.1.1
+Author: Soren Ning
+Name: trollstore 简体中文包
+
+Package: com.ning.simcontrol
+Name: 蜂窝管理
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: Ning
+Author: Ning
+Section: 状态栏与控制中心
+Priority: optional
+Depends: firmware (>= 16.0), firmware (<< 18.0), com.opa334.ccsupport
+Description: Native SIM switches for the system Control Center on iOS 16 and 17.
+Icon: https://ning682.github.io/debs/icons/simcontrol.png
+Filename: debs/roothide/com.ning.simcontrol_1.0.1_iphoneos-arm64e.deb
+Size: 151144
+MD5sum: 920559a7a8d3c03bf8ae649dd57b89a8
+SHA1: 31e338edd8fef74608e21c6444c15814d3f10e34
+SHA256: 586d51dbd28ce87ff74b211657ef2ace37e51e13d73ef7dd17699624547a7148
+
+Package: com.ning.dataswitch
+Name: 数据切换
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: Ning&Netskao
+Author: Ning&Netskao
+Section: 状态栏与控制中心
+Priority: optional
+Depends: firmware (>= 16.0), firmware (<< 18.0), com.opa334.ccsupport
+Description: Independent cellular data switching module for Control Center on iOS 16 and 17.
+Icon: https://ning682.github.io/debs/icons/dataswitch.png
+Filename: debs/roothide/com.ning.dataswitch_1.0_iphoneos-arm64e.deb
+Size: 140722
+MD5sum: 51f98891a16e6d0b49f57442533c4acf
+SHA1: ec8fc173e4e9a99756406a431f01ed74f531be2f
+SHA256: e7d9b0753b25c7778fb19ae25db362b30a8c69ac0ec70d433d0a1505c4ee0876
+
+Package: com.ning.qqencryption
+Name: qqEncryption
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: Ning
+Author: Ning
+Section: Tweaks
+Priority: optional
+Depends: firmware (>= 15.0)
+Conflicts: com.ning.qqphotobase64
+Replaces: com.ning.qqphotobase64
+Description: QQ static-photo Base64 containers with a circular toggle and file decode preview. Base64 provides no secrecy.
+Filename: debs/roothide/com.ning.qqencryption_1.0.1_iphoneos-arm64e.deb
+Size: 60040
+MD5sum: 83da2d390342daf02b4c4f66948a1388
+SHA1: 059d0ebfe325301ce029dbf5cb4850051cc9a959
+SHA256: 9b3e07eaf48519f3d8ce1922a61263b9e0543764a6181562522e3192ed2ec5bb
+Icon: https://ning682.github.io/debs/icons/qqencryption.png
+SileoDepiction: https://ning682.github.io/depictions/qqencryption.json
+
+Package: com.soren.glassicons
+Version: 0.11
+Architecture: iphoneos-arm64e
+Maintainer: Ning
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/roothide/com.soren.glassicons_0.11_iphoneos-arm64e.deb
+Size: 31264
+MD5sum: 891117fa70a3f1f9702ac3e18b829f16
+SHA1: 2f731f8976001337a13e2ba43eda947140b02eca
+SHA256: 28ee4cc3b830af67b25734dc6d67172b8be723b1f3277c3205bdd8f7f1fdf2e0
+Section: 桌面美化
+Priority: optional
+Description: Subtle glass rim and sheen for SpringBoard app icons (iOS 15-17, RootHide)
+Tag: pw::application
+Author: Ning
+Icon: https://ning682.github.io/debs/icons/glassicons.png
+Name: GlassIcons
+
+Package: com.local.ios27statusbar
+Version: 1.2-2
+Architecture: iphoneos-arm64e
+Maintainer: 半生年华&yaowell&Benja Guo
+Installed-Size: 331
+Depends: mobilesubstrate
+Filename: debs/roothide/com.local.ios27statusbar_1.2-2_iphoneos-arm64e.deb
+Size: 59970
+MD5sum: 10da47e7fc68cbbb6ba355d5479cf9e4
+SHA1: b2f6774b819a192ec59825e889997ff777db521a
+SHA256: 79905286c6ca5b4300f71149eea9d65e7a2a74e7d48484be9a1f7d94ce5309ee
+Section: Tweaks
+Description: 模仿27系统状态栏 信号与Wi-Fi素材来源：Benja Guo  电池源码感谢yaowell提供
+Author: 半生年华&yaowell&Benja Guo
+Icon: https://ning682.github.io/debs/icons/ios27statusbar.png
+Name: iOS27状态栏
+
+Package: com.wkk.systembox
+Name: SystemX
+Version: 1.5-8-23
+Architecture: iphoneos-arm64e
+Installed-Size: 2792
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.clockglass
+Description: SystemX 原版液态 Dock + 仅清除按钮尺寸补丁；Maintainer/Author 保持原版 wkk。
+Filename: debs/roothide/com.wkk.systembox_1.5-8-23_iphoneos-arm64e.deb
+Size: 1079782
+MD5sum: 893666a4e895836a5cddb40bfa5abc35
+SHA1: 6aa46eb18c08d1eb2f278e5f3cf1dad699840d90
+SHA256: aef52c7a71357a99c79cf7c561c671471051b500c8ba1994a00072eb5b2d8443
+Icon: https://ning682.github.io/debs/icons/systemx.png
+
+Package: com.ning.themeboard
+Name: ThemeBoard
+Version: 1.51
+Architecture: iphoneos-arm64e
+Description: 图标主题管理与应用。兼容 SnowBoard / Anemone 的 IconBundles 主题格式，浏览、预览、一键应用。本包只含 App，不含注入引擎。
+Maintainer: Ning
+Author: Ning
+Section: 主题
+Depends: firmware (>= 15.0)
+Installed-Size: 200
+Filename: debs/roothide/com.ning.themeboard_1.51_iphoneos-arm64e.deb
+Size: 860490
+MD5sum: e5e29d832097600b54143d1bb7635b8b
+SHA1: 05a8844ce01f796ff069a2ada8af4f65eca9a769
+SHA256: 2506d8818eaac7b20afba825d066ae357f3eb7a049ae907ac57a4c20ac73919b
+Icon: https://ning682.github.io/debs/icons/themeboard.png
+SileoDepiction: https://ning682.github.io/depictions/themeboard.json
+
+Package: com.ning.themeboard.engine
+Name: ThemeBoard 引擎
+Version: 1.51
+Architecture: iphoneos-arm64e
+Description: ThemeBoard 的图标替换引擎（注入 SpringBoard）。只需要装一次，之后换主题不用重装。
+Maintainer: Ning
+Author: Ning
+Section: 主题
+Depends: mobilesubstrate
+Filename: debs/roothide/com.ning.themeboard.engine_1.51_iphoneos-arm64e.deb
+Size: 122124
+MD5sum: 3ef97cdf5c7a35e64d972a9d457c8246
+SHA1: 5c3038cf033cda4b656c4050d1c8ab93ec9b38a1
+SHA256: 4a11e8da92f5a9230421ce387e5ec88d7c2270d95d6907a55ebeb81410f5eb33
+Icon: https://ning682.github.io/debs/icons/themeboard.png
+SileoDepiction: https://ning682.github.io/depictions/themeboard-engine.json
+
+Package: com.ning.betterccbrightness
+Name: 亮度增强
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Description: 为控制中心亮度模块扩展更多控制（二改版：两侧滑杆使用系统控制中心原生背景）
+Maintainer: Ning&level3tjg
+Author: Ning&level3tjg
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+Filename: debs/roothide/com.ning.betterccbrightness_1.0.2_iphoneos-arm64e.deb
+Size: 36586
+MD5sum: 5afbba85224cd6216d61ea667938b8fc
+SHA1: 32aa10ed2f58dddea3c94ae564f10f8a3dfc5a92
+SHA256: 91d88f92d317992971b9f419339ecbc09a3d41838b70f25f5f8561667a03d129
+
+Package: com.ning.controlcenter18
+Name: ControlCenter18
+Description: 把iOS18控制中心完整移植到iOS16/17:添加页面、自定义每个按钮、直接在控制中心里移动或移除它们。
+Maintainer: Ning
+Author: Ning
+Section: Tweaks
+Conflicts: com.dao.ccless, com.evgeniy558.controlcenter18
+Replaces: com.dao.ccless, com.evgeniy558.controlcenter18
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), com.opa334.ccsupport
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 11554
+Provides: com.evgeniy558.controlcenter18
+Icon: https://ning682.github.io/debs/icons/com.ning.controlcenter18.png
+Filename: debs/roothide/com.ning.controlcenter18_1.0_iphoneos-arm64e.deb
+Size: 1845652
+MD5sum: 6263cadfa07cbbb38f476770ad63f889
+SHA1: a0d4ee0f184c51012336500769996069eab1dc16
+SHA256: 2548e133a24af220d196080b06c8b7a59a3d2d468ec1b00287aa61fb60b9bf8a
+
+Package: com.ning.keyboardglass
+Name: Ning Keyboard Glass
+Version: 0.2.5
+Architecture: iphoneos-arm64e
+Maintainer: Ning
+Author: Ning
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Description: Adjustable glass material for system keyboards on iOS 16 and 17.
+Installed-Size: 266
+Filename: debs/roothide/com.ning.keyboardglass_0.2.5_iphoneos-arm64e.deb
+Size: 48836
+MD5sum: 3db1ab5e21c0607f83f214f0c4ec55c6
+SHA1: d8f3535bcd0d8d596e0801872cb683168af93136
+SHA256: c94495ac00af622179fee95bf6b16977bcdc292d30fa4dcbc69e4018fbef9ad8
+
+Package: com.ning.theseusswitch
+Name: 27液态开关
+Version: 1.5
+Architecture: iphoneos-arm64e
+Maintainer: Ning
+Author: Ning
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, roothide (>= 0.0.1)
+Conflicts: com.ning.glassswitchdock, com.ning.switch, com.ning.daynightswitch
+Installed-Size: 1102
+Description: Standalone original Theseus switch integration.
+Tag: purpose::extension
+Homepage: https://github.com/valzevul/Theseus
+Filename: debs/roothide/com.ning.theseusswitch_1.5_iphoneos-arm64e.deb
+Size: 364902
+MD5sum: 85136fd6bc96cb26536a220c8b127147
+SHA1: 071acdc455478984ff3dfe601acd2a0f90455b2a
+SHA256: c60fb87f632c3690d4b42d0eae0f8ef05b77c3b247eac75701b941f881a69569
+
