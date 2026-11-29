@@ -53,8 +53,7 @@
     "Section": "应用",
     "Description": "Simplified Chinese UI localization layer for TrollStore 2.1.1",
     "Author": "Soren Ning",
-    "Name": "trollstore 简体中文包",
-    "Icon": "https://ning682.github.io/debs/icons/source-wrench.png"
+    "Name": "trollstore 简体中文包"
   },
   {
     "Package": "com.ning.simcontrol",
@@ -220,8 +219,7 @@
     "Size": "36586",
     "MD5sum": "5afbba85224cd6216d61ea667938b8fc",
     "SHA1": "32aa10ed2f58dddea3c94ae564f10f8a3dfc5a92",
-    "SHA256": "91d88f92d317992971b9f419339ecbc09a3d41838b70f25f5f8561667a03d129",
-    "Icon": "https://ning682.github.io/debs/icons/source-wrench.png"
+    "SHA256": "91d88f92d317992971b9f419339ecbc09a3d41838b70f25f5f8561667a03d129"
   },
   {
     "Package": "com.ning.controlcenter18",
@@ -259,8 +257,7 @@
     "Size": "48836",
     "MD5sum": "3db1ab5e21c0607f83f214f0c4ec55c6",
     "SHA1": "d8f3535bcd0d8d596e0801872cb683168af93136",
-    "SHA256": "c94495ac00af622179fee95bf6b16977bcdc292d30fa4dcbc69e4018fbef9ad8",
-    "Icon": "https://ning682.github.io/debs/icons/source-wrench.png"
+    "SHA256": "c94495ac00af622179fee95bf6b16977bcdc292d30fa4dcbc69e4018fbef9ad8"
   },
   {
     "Package": "com.ning.theseusswitch",
@@ -280,7 +277,45 @@
     "Size": "364902",
     "MD5sum": "85136fd6bc96cb26536a220c8b127147",
     "SHA1": "071acdc455478984ff3dfe601acd2a0f90455b2a",
-    "SHA256": "c60fb87f632c3690d4b42d0eae0f8ef05b77c3b247eac75701b941f881a69569",
-    "Icon": "https://ning682.github.io/debs/icons/source-wrench.png"
+    "SHA256": "c60fb87f632c3690d4b42d0eae0f8ef05b77c3b247eac75701b941f881a69569"
+  },
+  {
+    "Package": "com.evgeniy558.controlcenter18",
+    "Name": "ControlCenter18",
+    "Description": "把iOS18控制中心完整移植到iOS16/17:添加页面、自定义每个按钮、直接在控制中心里移动或移除它们。",
+    "Maintainer": "Ning&evgeniy558",
+    "Author": "Ning&evgeniy558",
+    "Section": "Tweaks",
+    "Conflicts": "com.dao.ccless",
+    "Replaces": "com.dao.ccless",
+    "Depends": "mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, com.opa334.ccsupport",
+    "Architecture": "iphoneos-arm64e",
+    "Version": "3.0-beta6",
+    "Installed-Size": "14110",
+    "Filename": "debs/roothide/com.evgeniy558.controlcenter18_3.0-beta6_iphoneos-arm64e.deb",
+    "Size": "2043932",
+    "MD5sum": "67681f423c819a8d625b67483c44208f",
+    "SHA1": "64d57e2ecb6e9091a8a3f74ae3792387a25d459e",
+    "SHA256": "4ca1b9f4432358d6ffd953a7a5a44d44df9b7b15149c276f4e2e8fa812e6c4f9",
+    "Icon": "https://ning682.github.io/debs/icons/com.ning.controlcenter18.png",
+    "SileoDepiction": "https://ning682.github.io/depictions/controlcenter18.json"
+  },
+  {
+    "Package": "ch.xxtou.hudapp.jb",
+    "Version": "2.0-15",
+    "Architecture": "iphoneos-arm64e",
+    "Maintainer": "Ning&Lessica",
+    "Depends": "firmware (>= 14.0)",
+    "Filename": "debs/roothide/ch.xxtou.hudapp.jb_2.0-15_iphoneos-arm64e.deb",
+    "Size": "139484",
+    "MD5sum": "2710827ae82f547b50eb3997b1b8826e",
+    "SHA1": "5da08d3b5238d77ddcea610f12ebac575b0d0ec9",
+    "SHA256": "645407ee986bfb2a7503c3ad15d9de035eaed9b6619120c5963f2aad1c13024f",
+    "Section": "应用",
+    "Icon": "https://ning682.github.io/debs/icons/trollspeed.png",
+    "Description": "Troll your speed, but jailbroken. 字体大小与偏移设置已整合进 App 内，系统设置入口已移除。",
+    "Author": "Ning&Lessica",
+    "Name": "TrollSpeed JB",
+    "SileoDepiction": "https://ning682.github.io/depictions/trollspeed.json"
   }
 ]

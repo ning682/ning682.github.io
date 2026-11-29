@@ -1,0 +1,35 @@
+{
+  "class": "DepictionTabView",
+  "tintColor": "#08a8b4",
+  "tabs": [
+    {
+      "tabname": "详情",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "ControlCenter18"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "把iOS18控制中心完整移植到iOS16/17:添加页面、自定义每个按钮、直接在控制中心里移动或移除它们。"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "3.0-beta6"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "RootHide · arm64e"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "Ning&evgeniy558"
+        }
+      ]
+    }
+  ]
+}

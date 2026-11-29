@@ -1,0 +1,35 @@
+{
+  "class": "DepictionTabView",
+  "tintColor": "#08a8b4",
+  "tabs": [
+    {
+      "tabname": "详情",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "TrollSpeed JB"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Troll your speed, but jailbroken. 字体大小与偏移设置已整合进 App 内，系统设置入口已移除。"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "2.0-15"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "RootHide · arm64e"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "Ning&Lessica"
+        }
+      ]
+    }
+  ]
+}
