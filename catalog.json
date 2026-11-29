@@ -53,7 +53,8 @@
     "Section": "应用",
     "Description": "Simplified Chinese UI localization layer for TrollStore 2.1.1",
     "Author": "Soren Ning",
-    "Name": "trollstore 简体中文包"
+    "Name": "trollstore 简体中文包",
+    "Icon": "https://ning682.github.io/debs/icons/source-wrench.png"
   },
   {
     "Package": "com.ning.simcontrol",
@@ -219,7 +220,8 @@
     "Size": "36586",
     "MD5sum": "5afbba85224cd6216d61ea667938b8fc",
     "SHA1": "32aa10ed2f58dddea3c94ae564f10f8a3dfc5a92",
-    "SHA256": "91d88f92d317992971b9f419339ecbc09a3d41838b70f25f5f8561667a03d129"
+    "SHA256": "91d88f92d317992971b9f419339ecbc09a3d41838b70f25f5f8561667a03d129",
+    "Icon": "https://ning682.github.io/debs/icons/source-wrench.png"
   },
   {
     "Package": "com.ning.controlcenter18",
@@ -257,7 +259,8 @@
     "Size": "48836",
     "MD5sum": "3db1ab5e21c0607f83f214f0c4ec55c6",
     "SHA1": "d8f3535bcd0d8d596e0801872cb683168af93136",
-    "SHA256": "c94495ac00af622179fee95bf6b16977bcdc292d30fa4dcbc69e4018fbef9ad8"
+    "SHA256": "c94495ac00af622179fee95bf6b16977bcdc292d30fa4dcbc69e4018fbef9ad8",
+    "Icon": "https://ning682.github.io/debs/icons/source-wrench.png"
   },
   {
     "Package": "com.ning.theseusswitch",
@@ -277,6 +280,7 @@
     "Size": "364902",
     "MD5sum": "85136fd6bc96cb26536a220c8b127147",
     "SHA1": "071acdc455478984ff3dfe601acd2a0f90455b2a",
-    "SHA256": "c60fb87f632c3690d4b42d0eae0f8ef05b77c3b247eac75701b941f881a69569"
+    "SHA256": "c60fb87f632c3690d4b42d0eae0f8ef05b77c3b247eac75701b941f881a69569",
+    "Icon": "https://ning682.github.io/debs/icons/source-wrench.png"
   }
 ]
