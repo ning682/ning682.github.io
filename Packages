@@ -305,3 +305,22 @@ Author: Ning&Lessica
 Name: TrollSpeed JB
 SileoDepiction: https://ning682.github.io/depictions/trollspeed.json
 
+Package: com.ning.27tabbar
+Name: 27TabBar
+Version: 0.3
+Architecture: iphoneos-arm64e
+Maintainer: Ning
+Author: Ning
+Section: Tweaks
+Priority: optional
+Depends: firmware (>= 16.0), mobilesubstrate
+Conflicts: com.ning.theseussystemtabs
+Replaces: com.ning.theseussystemtabs
+Installed-Size: 1523
+Description: 为标准 UIKit 标签栏接入 Theseus 浮动玻璃与拖动透镜。
+Filename: debs/roothide/com.ning.27tabbar_0.3_iphoneos-arm64e.deb
+Size: 506398
+MD5sum: 3c92cdbc36bab1a69da9bff306b6372c
+SHA1: c457be968cb2d73f1f6857821e17409f8bba8139
+SHA256: bc9720a510b2f413f96a3d5f04611a0d5d0222e2bf942113c758163106d275cd
+
