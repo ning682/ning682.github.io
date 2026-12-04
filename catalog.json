@@ -337,5 +337,18 @@
     "MD5sum": "3c92cdbc36bab1a69da9bff306b6372c",
     "SHA1": "c457be968cb2d73f1f6857821e17409f8bba8139",
     "SHA256": "bc9720a510b2f413f96a3d5f04611a0d5d0222e2bf942113c758163106d275cd"
+  },
+  {
+    "Package": "com.ning.notificationplatterglass",
+    "Name": "通知卡片玻璃",
+    "Version": "0.2.3",
+    "Architecture": "iphoneos-arm64e",
+    "Maintainer": "Ning",
+    "Author": "Ning",
+    "Section": "Tweaks",
+    "Depends": "mobilesubstrate, preferenceloader, firmware (>= 17.0)",
+    "Installed-Size": "308",
+    "Filename": "debs/roothide/com.ning.notificationplatterglass_0.2.3_iphoneos-arm64e.deb",
+    "Description": "原生设置可选模糊样式，并调节插件模糊强度与透明度。"
   }
 ]
