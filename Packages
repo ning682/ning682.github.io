@@ -340,3 +340,20 @@ MD5sum: 9a59d03aa43a2a1ba1c165c86bff5de1
 SHA1: 39232638e8c98f54d180fa1b0d8e348682ca3c87
 SHA256: cbc2b3b311123886c89841a35f336a9b0e31b1804d42b12ec3cc3b5ed6d8d354
 
+Package: com.ning.glassswitchdock
+Name: 液态dock
+Version: 0.1.28
+Architecture: iphoneos-arm64e
+Description: Zero-sampling real-time Theseus Clear glass background for the iOS Dock via backboardd Metal filter.
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate, roothide (>= 0.0.1)
+Section: Tweaks
+Icon: https://ning682.github.io/debs/icons/com.ning.glassswitchdock.png
+Maintainer: Ning
+Author: Ning
+Tag: purpose::extension
+Filename: debs/roothide/com.ning.glassswitchdock_0.1.28_iphoneos-arm64e.deb
+MD5sum: 57e8c83b31e221494851d20db2d2abdb
+SHA1: 2e4ae673794bf78cf61c3cc945b6313d78f70f11
+SHA256: c280d1a05316840098e953a9a09af54d434f15fe8ab045ef0386efd554234026
+Size: 150998
+
