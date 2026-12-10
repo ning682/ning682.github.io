@@ -368,5 +368,22 @@
     "SHA1": "9d1699b90681e0ad9a90e6bb9cf292cb0efece38",
     "SHA256": "42fc47eb42874bfc1cda8028cce2b7db2bd4992681597ef8fa699c00bf40dae3",
     "Size": "167816"
+  },
+  {
+    "Package": "com.ning.liquidflashlight27",
+    "Name": "Flashlight 27",
+    "Version": "0.1.15",
+    "Architecture": "iphoneos-arm64e",
+    "Maintainer": "Ning",
+    "Author": "Ning",
+    "Section": "Tweaks",
+    "Depends": "mobilesubstrate, firmware (>= 17.0)",
+    "Installed-Size": "1565",
+    "Description": "Independent iOS 27.3 Dynamic Flashlight port for iOS 17.",
+    "Filename": "debs/roothide/com.ning.liquidflashlight27_0.1.15_iphoneos-arm64e.deb",
+    "Size": "977512",
+    "MD5sum": "5976c9c5acfcf59ff0cd0e1cd9b64a40",
+    "SHA1": "d77b6780cd6672a2dc88ec77fb48e77ef5cc2038",
+    "SHA256": "cbb7ceb959d998f4fae836c7e6d2ff10248c9ef932ec91a11a34bd61f7180191"
   }
 ]
