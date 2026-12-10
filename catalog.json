@@ -232,15 +232,15 @@
     "Replaces": "com.dao.ccless, com.evgeniy558.controlcenter18",
     "Depends": "mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), com.opa334.ccsupport",
     "Architecture": "iphoneos-arm64e",
-    "Version": "1.0",
-    "Installed-Size": "11554",
+    "Version": "1.0.31",
+    "Installed-Size": "12006",
     "Provides": "com.evgeniy558.controlcenter18",
     "Icon": "https://ning682.github.io/debs/icons/com.ning.controlcenter18.png",
-    "Filename": "debs/roothide/com.ning.controlcenter18_1.0_iphoneos-arm64e.deb",
-    "Size": "1845652",
-    "MD5sum": "6263cadfa07cbbb38f476770ad63f889",
-    "SHA1": "a0d4ee0f184c51012336500769996069eab1dc16",
-    "SHA256": "2548e133a24af220d196080b06c8b7a59a3d2d468ec1b00287aa61fb60b9bf8a"
+    "Filename": "debs/roothide/com.ning.controlcenter18_1.0.31_iphoneos-arm64e.deb",
+    "Size": "1974214",
+    "MD5sum": "58100b42346d113d28349ad863d0ee01",
+    "SHA1": "171823d10e5dc3e00bb87ef8d5b6919244e72023",
+    "SHA256": "b5a5e77fa99199189332b515e621fc5c81b3c05488652d1b9479a60cf481e28b"
   },
   {
     "Package": "com.ning.keyboardglass",
