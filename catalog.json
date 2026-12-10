@@ -385,5 +385,22 @@
     "MD5sum": "5976c9c5acfcf59ff0cd0e1cd9b64a40",
     "SHA1": "d77b6780cd6672a2dc88ec77fb48e77ef5cc2038",
     "SHA256": "cbb7ceb959d998f4fae836c7e6d2ff10248c9ef932ec91a11a34bd61f7180191"
+  },
+  {
+    "Package": "com.keyboardshell17.theme",
+    "Name": "KeyboardShell17",
+    "Version": "0.9.14",
+    "Architecture": "iphoneos-arm64e",
+    "Maintainer": "Ning&半生年华",
+    "Author": "Ning&半生年华",
+    "Section": "Tweaks",
+    "Depends": "firmware (>= 17.0), preferenceloader",
+    "Installed-Size": "431",
+    "Description": "Native keyboard glass rim with customizable base and keycap colors",
+    "Filename": "debs/roothide/com.keyboardshell17.theme_0.9.14_iphoneos-arm64e.deb",
+    "Size": "123948",
+    "MD5sum": "2b8ea0307eb629f5faecc91fd0e15d7e",
+    "SHA1": "ac06367279d798e998e9fc1a8ac609b3b4a18618",
+    "SHA256": "2278aa01b6ebe9ff470ccefea2e3bed93373c23fb5b3e68dd0de9bdcb7dc21bb"
   }
 ]
