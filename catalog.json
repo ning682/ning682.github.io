@@ -402,5 +402,24 @@
     "MD5sum": "2b8ea0307eb629f5faecc91fd0e15d7e",
     "SHA1": "ac06367279d798e998e9fc1a8ac609b3b4a18618",
     "SHA256": "2278aa01b6ebe9ff470ccefea2e3bed93373c23fb5b3e68dd0de9bdcb7dc21bb"
+  },
+  {
+    "Package": "com.ning.ios27controlcenter",
+    "Name": "iOS27控制中心",
+    "Version": "2.0.23",
+    "Architecture": "iphoneos-arm64e",
+    "Maintainer": "Ning",
+    "Author": "Ning",
+    "Section": "Tweaks",
+    "Conflicts": "com.dao.ccless, com.evgeniy558.controlcenter18, com.ning.controlcenter18",
+    "Replaces": "com.dao.ccless, com.evgeniy558.controlcenter18, com.ning.controlcenter18",
+    "Depends": "mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), com.opa334.ccsupport",
+    "Installed-Size": "10021",
+    "Description": "极简流畅版 iOS 27.3 液态玻璃控制中心：完整保留 2.0.15 SDF 液态玻璃边缘质感与光影，升级过渡期间双层顶底辉光、纯侧边暗轮廓与动态同步投影彻底消除音乐/滑块边缘闪烁与白条底黑边；同平面共享高斯模糊组、透明自动暂停抓屏与滚动防全树扫描大幅降发热并保持 120Hz 流畅；优化长按展开响应速度并移除专注模式月亮双层叠影。",
+    "Filename": "debs/roothide/com.ning.ios27controlcenter_2.0.23_iphoneos-arm64e.deb",
+    "Size": "1506960",
+    "MD5sum": "284098d4431b80092bc08f2c89f710ba",
+    "SHA1": "8b9f8cdb3b0348d1115d6d0325c25d7bd0f6a1e2",
+    "SHA256": "74f1ef344b902d857691844be7bb9806b9a20145523f299c439d68074cb1f6da"
   }
 ]
