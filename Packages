@@ -165,38 +165,24 @@ Icon: https://ning682.github.io/debs/icons/systemx.png
 
 Package: com.ning.themeboard
 Name: ThemeBoard
-Version: 1.54
+Version: 1.57
 Architecture: iphoneos-arm64e
-Description: 图标主题管理与应用。兼容 SnowBoard / Anemone 的 IconBundles 主题格式，浏览、预览、一键应用。本包只含 App，不含注入引擎。
+Description: 图标主题管理与应用。兼容 SnowBoard / Anemone 的 IconBundles 主题格式，浏览、预览、一键应用（内置注入引擎，单包即装即用）。
 Maintainer: Ning
 Author: Ning
 Section: 主题
-Depends: firmware (>= 15.0)
-Installed-Size: 200
-Filename: debs/roothide/com.ning.themeboard_1.54_iphoneos-arm64e.deb
-Size: 839892
-MD5sum: 453faeb355419d675367e888500019fd
-SHA1: 1a8e4b9815da9adf421c9d0b40f144c2feeb1a9a
-SHA256: 70d3b1a7529948ee2511cda127d79026ed5c5bb6a4150d7344bacd2c912384d9
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.ning.themeboard.engine
+Replaces: com.ning.themeboard.engine
+Provides: com.ning.themeboard.engine
+Installed-Size: 300
+Filename: debs/roothide/com.ning.themeboard_1.57_iphoneos-arm64e.deb
+Size: 940938
+MD5sum: 27521075446ce5ef8e1ce7280334b7a1
+SHA1: 077e845951f6192d092842f1c4dda4756796402e
+SHA256: 6a71789e58f9ba7524bc7e6aed02b020436228068b31f98b1d314491aaf337e5
 Icon: https://ning682.github.io/debs/icons/themeboard.png
 SileoDepiction: https://ning682.github.io/depictions/themeboard.json
-
-Package: com.ning.themeboard.engine
-Name: ThemeBoard 引擎
-Version: 1.54
-Architecture: iphoneos-arm64e
-Description: ThemeBoard 的图标替换引擎（注入 SpringBoard）。只需要装一次，之后换主题不用重装。
-Maintainer: Ning
-Author: Ning
-Section: 主题
-Depends: mobilesubstrate
-Filename: debs/roothide/com.ning.themeboard.engine_1.54_iphoneos-arm64e.deb
-Size: 110096
-MD5sum: 4f6825f354a75d7baa1e1655736c4f13
-SHA1: 47323b667cfbbb31bd23959657bf3015dbd4fc5c
-SHA256: ba86c36617a6cc46731f9e0000e8b81a62d4d5d49dc96b96a7ef9458790df40c
-Icon: https://ning682.github.io/debs/icons/themeboard.png
-SileoDepiction: https://ning682.github.io/depictions/themeboard-engine.json
 
 Package: com.ning.betterccbrightness
 Name: 亮度增强
