@@ -410,7 +410,7 @@
   {
     "Package": "com.ning.glassfolder",
     "Name": "Folder 27",
-    "Version": "0.1.16",
+    "Version": "0.1.17",
     "Architecture": "iphoneos-arm64e",
     "Description": "Independent folder-only Theseus Clear material, based exclusively on GlassSwitchDock 0.1.25 e51729f. Source adaptation; device validation pending.",
     "Depends": "mobilesubstrate, firmware (>= 15.0), roothide (>= 0.0.1)",
@@ -419,10 +419,10 @@
     "Author": "Ning",
     "Tag": "purpose::extension",
     "Installed-Size": "398",
-    "Filename": "debs/roothide/com.ning.glassfolder_0.1.16_iphoneos-arm64e.deb",
-    "Size": "125866",
-    "MD5sum": "de499b5e57ad12c1fb0794f968531bdc",
-    "SHA1": "29e49442ab9ca125ddb1ded5f002f4837e5c9145",
-    "SHA256": "fd57a396cc10aa5d499e245684d448cd2a77bd6308342dd667ae25ae12be448f"
+    "Filename": "debs/roothide/com.ning.glassfolder_0.1.17_iphoneos-arm64e.deb",
+    "Size": "126688",
+    "MD5sum": "22f0cc739a8d0db458a18e6400d2badc",
+    "SHA1": "e91a6377f353b797b0f8d7b8f563be16fceaa9d3",
+    "SHA256": "8c926f14517f1ac15d18c44db62ae069b7aaf2f4eaf09cabf0cb2f54a9f30c7d"
   }
 ]
