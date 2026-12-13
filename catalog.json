@@ -339,7 +339,7 @@
   {
     "Package": "com.ning.glassswitchdock",
     "Name": "dock27",
-    "Version": "0.1.31",
+    "Version": "0.1.33",
     "Architecture": "iphoneos-arm64e",
     "Description": "Zero-sampling real-time Theseus Clear glass background for the iOS Dock via backboardd Metal filter.",
     "Depends": "firmware (>= 15.0), preferenceloader, mobilesubstrate, roothide (>= 0.0.1)",
@@ -348,11 +348,11 @@
     "Maintainer": "Ning",
     "Author": "Ning",
     "Tag": "purpose::extension",
-    "Filename": "debs/roothide/com.ning.glassswitchdock_0.1.31_iphoneos-arm64e.deb",
-    "MD5sum": "358307e23ffac41207ad47ca6c325516",
-    "SHA1": "9d1699b90681e0ad9a90e6bb9cf292cb0efece38",
-    "SHA256": "42fc47eb42874bfc1cda8028cce2b7db2bd4992681597ef8fa699c00bf40dae3",
-    "Size": "167816"
+    "Filename": "debs/roothide/com.ning.glassswitchdock_0.1.33_iphoneos-arm64e.deb",
+    "MD5sum": "4f60dc9cb48380a76251d039f11020d9",
+    "SHA1": "360cce259ae82fd392e3abfa726dcfc43dea744a",
+    "SHA256": "e369bfd97cfbad1124420a347b27cdce45cea79cd649fc2a06fa105802af335f",
+    "Size": "183162"
   },
   {
     "Package": "com.ning.liquidflashlight27",
