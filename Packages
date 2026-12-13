@@ -165,7 +165,7 @@ Icon: https://ning682.github.io/debs/icons/systemx.png
 
 Package: com.ning.themeboard
 Name: ThemeBoard
-Version: 1.62
+Version: 1.63
 Architecture: iphoneos-arm64e
 Description: 图标主题管理与应用。兼容 SnowBoard / Anemone 的 IconBundles 主题格式，浏览、预览、一键应用（内置注入引擎，单包即装即用）。
 Maintainer: Ning
@@ -176,11 +176,11 @@ Conflicts: com.ning.themeboard.engine
 Replaces: com.ning.themeboard.engine
 Provides: com.ning.themeboard.engine
 Installed-Size: 300
-Filename: debs/roothide/com.ning.themeboard_1.62_iphoneos-arm64e.deb
-Size: 1127664
-MD5sum: 3f87fb0955f6653f9b4a930630553be4
-SHA1: 0fc95ff26927f20f32d231c6564386afa0859f81
-SHA256: 646b6d14b0ab23a0e426abbf6c75de145f83493c5eb626eaacd47edd38a2368c
+Filename: debs/roothide/com.ning.themeboard_1.63_iphoneos-arm64e.deb
+Size: 1144022
+MD5sum: c621741e40191027761dcd6016d402d1
+SHA1: f1cf48c2ef874fde8221edebaa7a3f4fb9be9768
+SHA256: 11462dc330fcedeb9c1388af3df3e201e4970086f91120fcf1aee33eb084966b
 Icon: https://ning682.github.io/debs/icons/com.ning.themeboard.png
 SileoDepiction: https://ning682.github.io/depictions/themeboard.json
 
