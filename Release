@@ -5,20 +5,20 @@ Version: 1.0
 Architectures: iphoneos-arm64e
 Components: main
 Description: Ning源 · RootHide
-Date: Sun, 13 Dec 2026 15:30:45 GMT
+Date: Mon, 14 Dec 2026 07:34:23 GMT
 
 MD5Sum:
- b093adde8fdddc9acec5f5a334ec1602 16309 Packages
- 3a6216266e489520a38dacf4c58873b1 6260 Packages.gz
- bc194caed314609fcfeadf3d298876b6 5821 Packages.bz2
- 8d90a5b32f44e3f79529ca6733bbc4d6 5692 Packages.xz
+ 795fc443c29fe6da55a9d23e97db5a9e 17010 Packages
+ b13c33039b42aaa70dc404f9fd31712e 6464 Packages.gz
+ cc0f714ce1f61b97dfaffce86376fc2d 5969 Packages.bz2
+ e98e47178df8a022d80868ff45cf6412 5872 Packages.xz
 SHA1:
- 6fc49935dbc97b3469533800d4bfa6219f09fcbb 16309 Packages
- e4124d2fecf89316d852ea886f2143e9b3a33c69 6260 Packages.gz
- f9c674d0a6618d06f17960231b77cd6ae7f9a7fc 5821 Packages.bz2
- e0c7e892f89500d8bd91f0d0b3eb773daf612c86 5692 Packages.xz
+ 21873dfe9454cd428111efcee6e8efc2df07274e 17010 Packages
+ 971fd9eb7453df1a8eca403eb875bd9962c5b1b1 6464 Packages.gz
+ 4f554b9510634ad13e706d86354e16af23bad338 5969 Packages.bz2
+ 8b7ca65982eb2f2b0c9efb83bec6dfa36bf17262 5872 Packages.xz
 SHA256:
- f0d2b4dc54b12dafe70e6a24d20ef9bd77324be8b3c6539bc875289413097c58 16309 Packages
- 22a546e3a090fbdf8a064cfadce3ea77cb2b407fc0209a643ccd8c37090844de 6260 Packages.gz
- d9049cc553f7567539ea28abbf4048c47d73f87a4dcb0b602b7a4901a4eeee21 5821 Packages.bz2
- 6db675b39b51514ef15c5480ee76a81a2c386e19927b740b7722da53947b7e8f 5692 Packages.xz
+ 19bb13472c12764022cbb86c127574262d187767d4b4bddeef1b67facb9b4ca9 17010 Packages
+ 073be809bf7e0f9ebb8b389f8676db1f6536b861d385c4cd855bd835b7ce11fe 6464 Packages.gz
+ 8ae1fafd2654f7cb1102c26aec7921eb2f294ed10c01bc24fc6ad05e4dfcf33a 5969 Packages.bz2
+ ce9535c222c570b409129cd5de2ba4f81cce6e88c05a439c47eb49fcacf1a6f0 5872 Packages.xz

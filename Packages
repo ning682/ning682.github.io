@@ -410,3 +410,22 @@ MD5sum: 22f0cc739a8d0db458a18e6400d2badc
 SHA1: e91a6377f353b797b0f8d7b8f563be16fceaa9d3
 SHA256: 8c926f14517f1ac15d18c44db62ae069b7aaf2f4eaf09cabf0cb2f54a9f30c7d
 
+Package: com.banshengnianhua.theseusmenu
+Name: 编辑菜单
+Version: 1.2
+Architecture: iphoneos-arm64e
+Description: 使用 GlassPlatter 玻璃底托的系统文本编辑菜单
+Depends: firmware (>= 16.0), mobilesubstrate, roothide (>= 0.0.1)
+Section: Tweaks
+Maintainer: Ning&半生年华
+Author: Ning&半生年华
+Tag: purpose::extension
+Conflicts: com.ning.theseusmenu
+Replaces: com.ning.theseusmenu
+Homepage: https://github.com/valzevul/Theseus
+Filename: debs/roothide/com.banshengnianhua.theseusmenu_1.2_iphoneos-arm64e.deb
+Size: 69866
+MD5sum: 2f8572dd42ba39b042911c657b8c9a3f
+SHA1: 5f807ba39c104cccf301a1ca9e81fa4d3d1883c2
+SHA256: 311c3fdc000957f33bc2266f14f48cc66c86e77c976a81a993dd41542dd23f8f
+
