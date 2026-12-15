@@ -444,5 +444,26 @@
     "MD5sum": "2f8572dd42ba39b042911c657b8c9a3f",
     "SHA1": "5f807ba39c104cccf301a1ca9e81fa4d3d1883c2",
     "SHA256": "311c3fdc000957f33bc2266f14f48cc66c86e77c976a81a993dd41542dd23f8f"
+  },
+  {
+    "Package": "com.ning.ios2627anims",
+    "Name": "iOS 27 动画",
+    "Description": "iOS 27 应用开关精灵动画与通知中心图标飞入；简体中文汉化版。",
+    "Maintainer": "Ning",
+    "Author": "Ning",
+    "Homepage": "https://github.com/Ning9527Repo/ios27-animations-1.5.5-zh",
+    "Section": "Tweaks",
+    "Depends": "mobilesubstrate, preferenceloader, com.opa334.libsandy, firmware (>= 16.0), roothide (>= 0.0.1)",
+    "Conflicts": "com.bazik1337.ios2627anims, com.ning.keyboardglass, com.keyboardshell17.theme, com.ning.liquidflashlight27, com.bazik1337.ios27animsreborn, com.bazik.codexgenie27, com.bazik.genie27, com.ning.liquiddesktop, com.ning.glassswitchdock, com.ning.glassfolder",
+    "Replaces": "com.bazik1337.ios2627anims, com.ning.keyboardglass, com.keyboardshell17.theme, com.ning.liquidflashlight27, com.bazik.codexgenie27, com.ning.liquiddesktop, com.ning.glassswitchdock, com.ning.glassfolder",
+    "Architecture": "iphoneos-arm64e",
+    "Version": "0.3.57",
+    "Installed-Size": "5080",
+    "Icon": "https://ning682.github.io/debs/icons/com.ning.ios2627anims.png",
+    "Filename": "debs/roothide/com.ning.ios2627anims_0.3.57_iphoneos-arm64e.deb",
+    "Size": "1838040",
+    "MD5sum": "736292e6fdb8ed038ddc94c285ab53b5",
+    "SHA1": "d8bb1a579a338d1bea3f49282922b6841129ffdd",
+    "SHA256": "a1ecb8ebf1981af6fedbea7d518e0b4223dafcc3e8c6e9b57f2d69c8df2f497a"
   }
 ]
