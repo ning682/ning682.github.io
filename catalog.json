@@ -465,5 +465,21 @@
     "MD5sum": "736292e6fdb8ed038ddc94c285ab53b5",
     "SHA1": "d8bb1a579a338d1bea3f49282922b6841129ffdd",
     "SHA256": "a1ecb8ebf1981af6fedbea7d518e0b4223dafcc3e8c6e9b57f2d69c8df2f497a"
+  },
+  {
+    "Package": "com.ning.liquidalert",
+    "Name": "LiquidAlert",
+    "Version": "0.2.21",
+    "Architecture": "iphoneos-arm64e",
+    "Description": "iOS 系统居中弹窗液态玻璃样式（实时模糊）",
+    "Maintainer": "Ning",
+    "Author": "Ning",
+    "Section": "Tweaks",
+    "Depends": "firmware (>= 15.0), mobilesubstrate, preferenceloader",
+    "Filename": "debs/roothide/com.ning.liquidalert_0.2.21_iphoneos-arm64e.deb",
+    "Size": "93128",
+    "MD5sum": "1e57f07b63ba91c7a2d2af734dbb3e13",
+    "SHA1": "1f8c49ba990478a152079f7610000e096472f12a",
+    "SHA256": "22141856fa0875988aed8af64ef0e9f335356d9f75d6102bee0112bc782d3271"
   }
 ]
