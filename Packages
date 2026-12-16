@@ -464,3 +464,20 @@ MD5sum: 1e57f07b63ba91c7a2d2af734dbb3e13
 SHA1: 1f8c49ba990478a152079f7610000e096472f12a
 SHA256: 22141856fa0875988aed8af64ef0e9f335356d9f75d6102bee0112bc782d3271
 
+Package: com.ning.liquid3d
+Name: liquid 3D
+Version: 0.1.7
+Architecture: iphoneos-arm64e
+Maintainer: Ning
+Author: Ning
+Section: Tweaks
+Priority: optional
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Installed-Size: 62
+Description: iOS 27 液态 3D 菜单玻璃，支持跨进程开关同步与低开销实时材质。
+Filename: debs/roothide/com.ning.liquid3d_0.1.7_iphoneos-arm64e.deb
+Size: 64488
+MD5sum: 6aa2fb77446f0473db83e85215285083
+SHA1: 8e0cf09782bbdbdb0dde21ece7a4bb9f98418899
+SHA256: 4fe8e7266bda827347275b1d415ebbb2a138b49f2f84f0cc1ec592d7198687d7
+
