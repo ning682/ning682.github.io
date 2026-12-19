@@ -451,18 +451,18 @@ SHA256: a1ecb8ebf1981af6fedbea7d518e0b4223dafcc3e8c6e9b57f2d69c8df2f497a
 
 Package: com.ning.liquidalert
 Name: LiquidAlert
-Version: 0.2.21
+Version: 0.2.23
 Architecture: iphoneos-arm64e
 Description: iOS 系统居中弹窗液态玻璃样式（实时模糊）
 Maintainer: Ning
 Author: Ning
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/roothide/com.ning.liquidalert_0.2.21_iphoneos-arm64e.deb
-Size: 93128
-MD5sum: 1e57f07b63ba91c7a2d2af734dbb3e13
-SHA1: 1f8c49ba990478a152079f7610000e096472f12a
-SHA256: 22141856fa0875988aed8af64ef0e9f335356d9f75d6102bee0112bc782d3271
+Filename: debs/roothide/com.ning.liquidalert_0.2.23_iphoneos-arm64e.deb
+Size: 96442
+MD5sum: 1afd57d7eb8778aa907bfec5568610d7
+SHA1: 74c60ddec95a1a9bbd476fa0ee32cd90d692065e
+SHA256: 918cb1c206fdccf97d9c3cfb6fa2dbd092460dfe3273700814df307aa8968f28
 
 Package: com.ning.liquid3d
 Name: liquid 3D
