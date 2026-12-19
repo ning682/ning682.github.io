@@ -321,6 +321,10 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
 Installed-Size: 308
 Filename: debs/roothide/com.ning.notificationplatterglass_0.2.3_iphoneos-arm64e.deb
 Description: 原生设置可选模糊样式，并调节插件模糊强度与透明度。
+Size: 54446
+MD5sum: 9a59d03aa43a2a1ba1c165c86bff5de1
+SHA1: 39232638e8c98f54d180fa1b0d8e348682ca3c87
+SHA256: cbc2b3b311123886c89841a35f336a9b0e31b1804d42b12ec3cc3b5ed6d8d354
 
 Package: com.ning.glassswitchdock
 Name: dock27
@@ -462,20 +466,21 @@ SHA256: 22141856fa0875988aed8af64ef0e9f335356d9f75d6102bee0112bc782d3271
 
 Package: com.ning.liquid3d
 Name: liquid 3D
-Version: 0.1.7
+Version: 0.1.11
 Architecture: iphoneos-arm64e
 Maintainer: Ning
 Author: Ning
 Section: Tweaks
 Priority: optional
-Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
-Installed-Size: 62
-Description: iOS 27 液态 3D 菜单玻璃，支持跨进程开关同步与低开销实时材质。
-Filename: debs/roothide/com.ning.liquid3d_0.1.7_iphoneos-arm64e.deb
-Size: 64488
-MD5sum: 6aa2fb77446f0473db83e85215285083
-SHA1: 8e0cf09782bbdbdb0dde21ece7a4bb9f98418899
-SHA256: 4fe8e7266bda827347275b1d415ebbb2a138b49f2f84f0cc1ec592d7198687d7
+Depends: mobilesubstrate, firmware (>= 17.0), preferenceloader, roothide (>= 0.0.1)
+Tag: purpose::extension
+Installed-Size: 355
+Description: iOS 原生长按菜单玻璃材质、跟手高光与选中胶囊，可在设置中调整。
+Filename: debs/roothide/com.ning.liquid3d_0.1.11_iphoneos-arm64e.deb
+Size: 88208
+MD5sum: e2cdc7b47311277fd3ca88cc89b70337
+SHA1: 5734628719116f2decf6f7e9f54a698341b0fe84
+SHA256: 0cb073c581a2909031a824769b2375bf0480cbcb43f604a2b2b5c07a1c5fd401
 
 Package: com.ning.glasssystemui
 Name: GlassSystemUI
